@@ -18,6 +18,8 @@ Each formation is assigned an "experience point limit" where, when crossed, stop
 |Lunar Subterrane Part 2|20,000-60,000|100,000|
 |Final Gauntlet|50,000-200,000|Zeromus|
 
+In hard difficulty, these limits are increased by 50%, or 1.5x.  In very hard difficulty, these limits are increased by 150%, or 2.5x.
+
 ## HP Percentage Limit
 If a monster has a "percentage-based" attack, then they are restricted to a limit so we don't have, for example, two Ogopogos which would result in an instant party-wipe.
 
