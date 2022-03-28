@@ -1,24 +1,26 @@
 ## Experience point limits
 Each formation is assigned an "experience point limit" where, when crossed, stops formations of monsters with some exceptions.
-|Area|XP Limit|Boss XP Limit
-|----|--------|-------------|
-|Mist Cave|100-300|900|
-|Underground Waterway|300-800|1,400|
-|Mt. Hobs|300-1,100|2,500|
-|Mt. Ordeals|600-2,200|4,500|
-|Old Baron Waterway|500-2,500|6,000|
-|Magnes Cave|300-1,500|1,800|
-|Zot Tower|700-3,100|10,000|
-|Lower Babil|2,000-5,200|15,000|
-|Eblan Cave|1,200-4,400|4,800|
-|Upper Babil|1,500-5,500|20,000|
-|Feymarch Cave|2,000-7,000|30,000|
-|Bahamut Cave|2,500-10,000|40,000|
-|Lunar Subterrane Part 1|10,000-30,000|60,000|
-|Lunar Subterrane Part 2|20,000-60,000|100,000|
-|Final Gauntlet|50,000-200,000|Zeromus|
+|Area|XP Limit|Boss XP Limit|Trap Treasure Limit|
+|----|--------|-------------|-------------------|
+|Mist Cave|100-300|900|N/A|
+|Underground Waterway|300-800|1,400|N/A|
+|Mt. Hobs|300-1,100|2,500|N/A|
+|Mt. Ordeals|600-2,200|4,500|N/A|
+|Old Baron Waterway|500-2,500|6,000|N/A|
+|Magnes Cave|300-1,500|1,800|N/A|
+|Zot Tower|700-3,100|10,000|5,000|
+|Lower Babil|2,000-5,200|15,000|5,000-8,000|
+|Eblan Cave|1,200-4,400|4,800|8,000-10,000|
+|Upper Babil|1,500-5,500|20,000|12,000|
+|Feymarch Cave|2,000-7,000|30,000|40,000|
+|Bahamut Cave|2,500-10,000|40,000|N/A|
+|Lunar Subterrane Part 1|10,000-30,000|60,000|50,000-60,000|
+|Lunar Subterrane Part 2|20,000-60,000|100,000|70,000-150,000*|
+|Final Gauntlet|50,000-200,000|Zeromus|N/A|
 
 In hard difficulty, these limits are increased by 50%, or 1.5x.  In very hard difficulty, these limits are increased by 150%, or 2.5x.
+
+** - The "Lunar Boss" fight spots have an XP limit of 200,000 for all spots except the two treasure spot, which is 300,000.
 
 ## HP Percentage Limit
 If a monster has a "percentage-based" attack, then they are restricted to a limit so we don't have, for example, two Ogopogos which would result in an instant party-wipe.
@@ -48,4 +50,24 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Hard      |  60|
 |Very hard |  75|
 
-No duplication of bosses allowed except in very hard difficulty.
+## Monster quantity limits
+|Difficulty|Number|
+|--------- |------|
+|Very Easy |   3|
+|Easy      |   5|
+|Normal    |  7|
+|Hard      |  9|
+|Very hard |  9|
+
+### Other notable rules
+* When a monster is selected, it has a continuous 50/50 chance of being duplicated until the monster limit is reached.  When the XP limit is reached, see below.
+* No duplication of bosses allowed except in very hard difficulty.
+* When the XP limit is crossed, the following "after-effects" are added depending on difficulty:
+
+|Difficulty|Effect|
+|----------|------|
+|Very Easy|No additional monsters allowed|
+|Easy|No additional monsters allowed|
+|Normal|One additional duplication allowed (if 50/50 check passes)|
+|Hard|Additional duplications allowed (if each 50/50 check passes)|
+|Very Hard|If the 50/50 check passes, duplicate the last monster until there are 9 monsters in the group|
