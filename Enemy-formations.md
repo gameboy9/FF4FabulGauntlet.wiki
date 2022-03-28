@@ -7,11 +7,12 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |--------|----------|
 |Lunasaur|        20|
 
-|---------|----|
-|Very Easy|  50|
-|Easy     |  50|
-|Normal   |  50|
-|Hard     |  60|
-|Very hard|  75|
+|Difficulty|Pct|
+|--------- |----|
+|Very Easy |  50|
+|Easy      |  50|
+|Normal    |  50|
+|Hard      |  60|
+|Very hard |  75|
 
 No duplication of bosses allowed except in very hard difficulty.
