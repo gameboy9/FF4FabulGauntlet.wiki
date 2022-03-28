@@ -12,8 +12,10 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Chimera Brain|        25|
 |Leviathan|        25|
 |Ogopogo|        50|
-|Dark Bahamut|50|
+|Dark Bahamut*|50|
 |Attack Node|        10|
+
+* Doesn't have an HP Percentage attack, but Megaflare plus an HP Percentage attack would be BRUTAL.
 
 ### Monster difficulty limits
 |Difficulty|Pct |
