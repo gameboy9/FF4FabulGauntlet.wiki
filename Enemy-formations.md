@@ -5,9 +5,17 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 
 |Name    |Percentage|
 |--------|----------|
+|Chimera|        20|
+|Mech Dragon|        20|
+|Silver Dragon|        20|
 |Lunasaur|        20|
+|Chimera Brain|        25|
+|Leviathan|        25|
+|Ogopogo|        50|
+|Attack Node|        10|
 
-|Difficulty|Pct|
+### Monster difficulty limits
+|Difficulty|Pct |
 |--------- |----|
 |Very Easy |  50|
 |Easy      |  50|
