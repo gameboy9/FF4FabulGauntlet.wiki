@@ -1,3 +1,23 @@
+## Experience point limits
+Each formation is assigned an "experience point limit" where, when crossed, stops formations of monsters with some exceptions.
+|Area|XP Limit|Boss XP Limit
+|----|--------|-------------|
+|Mist Cave|100-300|900|
+|Underground Waterway|300-800|1400|
+|Mt. Hobs|300-1100|2500|
+|Mt. Ordeals|600-2200|4500|
+|Old Baron Waterway|500-2500|6000|
+|Magnes Cave|300-1500|1800|
+|Zot Tower|700-3100|10000|
+|Lower Babil|2,000-5,200|15,000|
+|Eblan Cave|1,200-4,400|4,800|
+|Upper Babil|1,500-5,500|20,000|
+|Feymarch Cave|2,000-7,000|30,000|
+|Bahamut Cave|2,500-10,000|40,000|
+|Lunar Subterrane Part 1|10,000-30,000|60,000|
+|Lunar Subterrane Part 2|20,000-60,000|100,000|
+|Final Gauntlet|50,000-200,000|Zeromus|
+
 ## HP Percentage Limit
 If a monster has a "percentage-based" attack, then they are restricted to a limit so we don't have, for example, two Ogopogos which would result in an instant party-wipe.
 
