@@ -59,9 +59,25 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Hard      |  9|
 |Very hard |  9|
 
-### Other notable rules
+## Monster restrictions
+|Monster|Additional|
+|-------|----------|
+|Golbez in Zot Tower|Disallowed|
+|Mystery Egg|Disallowed, but other monsters could start as Mystery Eggs...|
+|Zemus, Zeromus|Disallowed, except for the final fight in Zeromus' final form|
+
+## Monster follow-ups
+When a certain monster appears in the group, another monster may also appear automatically, provided that the group won't exceed the nine monster limit.  (This violates the monster quantity limits, above)
+|Monster|Additional|
+|-------|----------|
+
+## Other notable rules
 * When a monster is selected, it has a continuous 50/50 chance of being duplicated until the monster limit is reached.  When the XP limit is reached, see below.
 * No duplication of bosses allowed except in very hard difficulty.
+* Because Octomammoth and Scarmiglione I causes everyone else in the monster party to be defeated when they are defeated, those two monsters will be excluded if a different monster in the party exceeds 1,200 and 3,000 XP, respectively.
+* Baigan will be excluded if the CPU is also in the group.
+* Scarmiglione I will be excluded if either Cindy/Mindy/Sandy or Dr. Lugae are also in the group.
+* Cindy, Mindy, and Sandy will be excluded if Dr. Lugae is in the group.
 * When the XP limit is crossed, the following "after-effects" are added depending on difficulty:
 
 |Difficulty|Effect|
