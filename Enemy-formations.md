@@ -3,12 +3,12 @@ Each formation is assigned an "experience point limit" where, when crossed, stop
 |Area|XP Limit|Boss XP Limit
 |----|--------|-------------|
 |Mist Cave|100-300|900|
-|Underground Waterway|300-800|1400|
-|Mt. Hobs|300-1100|2500|
-|Mt. Ordeals|600-2200|4500|
-|Old Baron Waterway|500-2500|6000|
-|Magnes Cave|300-1500|1800|
-|Zot Tower|700-3100|10000|
+|Underground Waterway|300-800|1,400|
+|Mt. Hobs|300-1,100|2,500|
+|Mt. Ordeals|600-2,200|4,500|
+|Old Baron Waterway|500-2,500|6,000|
+|Magnes Cave|300-1,500|1,800|
+|Zot Tower|700-3,100|10,000|
 |Lower Babil|2,000-5,200|15,000|
 |Eblan Cave|1,200-4,400|4,800|
 |Upper Babil|1,500-5,500|20,000|
