@@ -1,3 +1,24 @@
+## Monster areas
+If "Involve only monsters associated with the area" is checked...
+
+|Area|Monsters|Bosses|
+|----|--------|------|
+|Mist Cave|Outside Baron, Mist, and Kaipo, Mist Cave|Mist Dragon, General, Girl (Rydia)|
+|Underground Waterway|Underground Waterway, Damcyan|Octomammoth, Antlion|
+|Mt. Hobs|Antlion Cave, Mt. Hobs, Outside Fabul, Original Fabul Gauntlet|Mom Bomb, Captain, Dragoon|
+|Mt. Ordeals|Outside Mysidia, Mt. Ordeals|Scarmiglione I or II, Dark Knight|
+|Old Baron Waterway|Old Baron Waterway|Baron Guard, Baigan, Cagnazzo, Dark Elf, Dark Dragon, Monk|
+|Magnes Cave|Magnes Cave|None|
+|Zot Tower|Troia, Zot Tower|Cindy/Mindy/Sandy, Barbariccia|
+|Lower Babil|Outside Dwarf Castle, Lower Babil|Calco/Brina, Dr. Lugae I or II|
+|Eblan Cave|Outside Eblan, Eblan Cave|Shadow Dragon|
+|Upper Babil|Outside Eblan, Eblan Cave, Upper Babil|Rubicante, Golbez|
+|Feymarch Cave|Feymarch Cave, other underground locations|Odin, Leviathan, Asura|
+|Bahamut Cave|Bahamut Cave, Sylvan Cave, Lunar Overworld|Odin, Leviathan, Asura, Bahamut|
+|Lunar Subterrane Part 1|Lunar Subterrane, Giant Of Babil|Demon Wall, Elemental Lord, CPU|
+|Lunar Subterrane Part 2|Lunar Subterrane (with harder monsters)|Plague, Lunasaur, Dark Bahamut, White Dragon|
+|Final Gauntlet|Lunar Subterrane (with harder monsters) and most bosses|Zeromus|
+
 ## Experience point limits
 Each formation is assigned an "experience point limit" where, when crossed, stops formations of monsters with some exceptions.
 |Area|XP Limit|Boss XP Limit|Trap Treasure Limit|
@@ -59,26 +80,69 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Hard      |  9|
 |Very hard |  9|
 
-## Monster restrictions
+## Monster restrictions/changes
 |Monster|Additional|
 |-------|----------|
 |Golbez in Zot Tower|Disallowed|
 |Mystery Egg|Disallowed, but other monsters could start as Mystery Eggs...|
 |Zemus, Zeromus|Disallowed, except for the final fight in Zeromus' final form|
+|Dark Elf|Disallowed unless it transitions to the Dark Dragon.  Limit one in that scenario.|
+|Lil' Murderer|Disallowed due to softlock on battle start.|
+|Trap Door|Disallowed due to softlock if it wants to transform.|
+|King/Queen Eblan|Disallowed due to it being a free battle.|
+|Calcobrena|Disallowed unless normally combined via Calco and Brina|
+|Bard|Disallowed because it's spoony|
+|Dragoon|Allowed, but you have to defeat it.  Same pattern as Fabul|
+|Girl|Allowed; summons Titan, granting a small amount of damage|
+|Karate|Allowed, but you have to defeat it via HP damage|
+|Dark Knight|Allowed, but you have to defeat it via HP damage|
+|Barnabas-Z|Disallowed unless it's via Dr. Lugae I|
+|Attack/Defense Node|Disallowed unless it's with the CPU, see below|
+|Rubicante|Disallowed unless it's the fight you would normally run into in Upper Babil.  Limit one in that scenario.|
+|Elemental Lords|Disallowed unless it's in the first phase|
+|Baron Captain or General|Limit one|
+|Octomammoth|Limit one|
+|Mom Bomb|Limit one due to explosion rule|
+|Scarmiglione I|Limit one due to script|
+|Sandy/Cindy/Mindy|Limit one each|
+|Shadow Dragon|Must defeat via HP damage, casts Black Fangs only.  Limit one|
+|Barbariccia|Limit one|
+|Cagnazzo|Limit one|
+|Dark Bahamut|Limit one|
+|Plague|Limit one|
+|Elemental Lord|Limit one due to script|
+|Golbez|Must defeat via 21,001 HP / no "pre-battle" script|
+|Zemus Breath|Attack is completely randomized, but is designed to be defeatable|
 
 ## Monster follow-ups
 When a certain monster appears in the group, another monster may also appear automatically, provided that the group won't exceed the nine monster limit.  (This violates the monster quantity limits, above)
 |Monster|Additional|
 |-------|----------|
+|Baron General|Baron Soldier|
+|Baron Captain|Baron Warrior|
+|Scarmiglione I|Skullnant|
+|Baigan|Two arms|
+|Cindy|Sandy, Mindy|
+|Golbez|Shadow Dragon|
+|Dr. Lugae I|Barnabas|
+|CPU|Attack and Defense Node|
+|Calco|Brina|
+|Brina|Calco|
+|Lunasaur|Another Lunasaur if only one exists|
 
 ## Other notable rules
-* When a monster is selected, it has a continuous 50/50 chance of being duplicated until the monster limit is reached.  When the XP limit is reached, see below.
-* No duplication of bosses allowed except in very hard difficulty.
-* Because Octomammoth and Scarmiglione I causes everyone else in the monster party to be defeated when they are defeated, those two monsters will be excluded if a different monster in the party exceeds 1,200 and 3,000 XP, respectively.
-* Baigan will be excluded if the CPU is also in the group.
-* Scarmiglione I will be excluded if either Cindy/Mindy/Sandy or Dr. Lugae are also in the group.
-* Cindy, Mindy, and Sandy will be excluded if Dr. Lugae is in the group.
-* When the XP limit is crossed, the following "after-effects" are added depending on difficulty:
+- When a monster is selected, it has a continuous 50/50 chance of being duplicated until the monster limit is reached.  When the XP limit is reached, see below.
+- Normally, you have a 10% chance of a back attack, a 10% chance of a preemptive fight, and a 10% chance of an ambush.  This rule is completely disregarded and it's a normal fight if...
+  - Dark Bahamut appears
+  - Zeromus appears
+  - The HP percentage-based attacks exceeds 20/35/50% in normal or easier/hard/very hard difficulties
+  - The experience of the fight exceeds 100,000/150,000/250,000 in normal or easier/hard/very hard difficulties.
+- No duplication of bosses allowed except in very hard difficulty.
+- Because Octomammoth and Scarmiglione I causes everyone else in the monster party to be defeated when they are defeated, those two monsters will be excluded if a different monster in the party exceeds 1,200 and 3,000 XP, respectively.
+- Baigan will be excluded if the CPU is also in the group.
+- Scarmiglione I will be excluded if either Cindy/Mindy/Sandy or Dr. Lugae are also in the group.
+- Cindy, Mindy, and Sandy will be excluded if Dr. Lugae is in the group.
+- When the XP limit is crossed, the following "after-effects" are added depending on difficulty:
 
 |Difficulty|Effect|
 |----------|------|
