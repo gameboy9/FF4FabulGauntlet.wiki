@@ -1,5 +1,5 @@
 ## Monster areas
-If "Involve only monsters associated with the area" is checked...
+Regular Gauntlets involve these monsters below if "Involve only monsters associated with the area" is checked.
 
 |Area|Monsters|Bosses|
 |----|--------|------|
@@ -18,6 +18,8 @@ If "Involve only monsters associated with the area" is checked...
 |Lunar Subterrane Part 1|Lunar Subterrane, Giant Of Babil|Demon Wall, Elemental Lord, CPU|
 |Lunar Subterrane Part 2|Lunar Subterrane (with harder monsters)|Plague, Lunasaur, Dark Bahamut, White Dragon|
 |Final Gauntlet|Lunar Subterrane (with harder monsters) and most bosses|Zeromus|
+
+If "Involve only monsters associated with the area" is NOT checked, or if a fight is a trap treasure fight or a "Lunar Boss" fight, the fights will consist of any monster, with restrictions listed below, involving a range between the (XP limit)^3/4 and the full XP limit, the limits listed below.
 
 ## Experience point limits
 Each formation is assigned an "experience point limit" where, when crossed, stops formations of monsters with some exceptions.
