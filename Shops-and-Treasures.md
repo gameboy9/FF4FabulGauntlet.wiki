@@ -14,7 +14,7 @@ If a duplicate item is drawn, the quantity of the store is reduced.
 ### Tiers
 
 |Area|Relaxed|Standard|Pro|
-|----|--------|---|
+|----|-------|--------|---|
 |Baron Town|1-2|1-1|1-1|
 |Mist Village|1-3|1-2|1-2|
 |Prior to Ordeals|2-4|2-3|1-3|
