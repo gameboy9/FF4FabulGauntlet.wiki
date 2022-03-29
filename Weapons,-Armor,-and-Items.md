@@ -49,6 +49,7 @@
 |Vampire Sword|+110 Atk, +90 Acc, -15 Str/Vit/Agl/Int/Spirit|DK Cecil|Absorbs HP, reverse for undead|
 |Megido Sword|+255 Atk, +99 Acc, +15 Str/Vit/Agl/Int/Spirit|DK Cecil|Casts Mega Flare when used in item|
 |Vampire Spear|+95 Atk, +90 Acc|Kain|Absorbs HP, reverse for undead|
+|Knife|+255 Atk, +99 Acc|Edward|Also exclusive to Free Enterprise|
 |Erdrick's Sword|+40 Atk, +90 Acc|Anyone||
 |Erdrick's Armor|+28 Def|Anyone|Resists Fire, Mute|
 |Silver Shield|+20 Def|Anyone||
