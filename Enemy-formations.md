@@ -110,7 +110,7 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Dark Bahamut|Limit one|
 |Plague|Limit one|
 |Elemental Lord|Limit one due to script|
-|Golbez|Disallowed except the Dwarf Castle fight.  No "HA HA HA!" pre-battle script.  Must defeat via HP attacks.  21,001 HP|
+|Golbez|Disallowed except the Dwarf Castle fight.  No "HA HA HA!" pre-battle script.  Must defeat via HP attacks.  23,001 HP|
 |Zemus Breath|Attack is completely randomized, but is designed to be defeatable|
 
 ## Monster follow-ups
