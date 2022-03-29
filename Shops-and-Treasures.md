@@ -52,5 +52,8 @@ Wild tier is always tier 1-9, unless "no super" is checked, then it's tier 1-8. 
 |Cave Of Bahamut|5-7|4-6|
 |Lunar Subterrane**|6-8|5-7|
 
+Wild tier is always tier 1-9, unless "no super" is checked, then it's tier 1-8.  Higher tiered items have a lower chance of being drawn.
+
 \* Trap treasures' item is two tiers higher than the base tier range for that location.  For Lunar Subterrane, the tier range is 8-9, unless "no super" is checked, then it's tier 8 only.
+
 ** Lunar Subterrane boss fights give an automatic tier 9 item, regardless of whether "no super" is checked or not.
