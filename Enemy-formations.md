@@ -83,7 +83,6 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 ## Monster restrictions/changes
 |Monster|Additional|
 |-------|----------|
-|Golbez in Zot Tower|Disallowed|
 |Mystery Egg|Disallowed, but other monsters could start as Mystery Eggs...|
 |Zemus, Zeromus|Disallowed, except for the final fight in Zeromus' final form|
 |Dark Elf|Disallowed unless it transitions to the Dark Dragon.  Limit one in that scenario.|
@@ -105,13 +104,13 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Mom Bomb|Limit one due to explosion rule|
 |Scarmiglione I|Limit one due to script|
 |Sandy/Cindy/Mindy|Limit one each|
-|Shadow Dragon|Must defeat via HP damage, casts Black Fangs only.  Limit one|
+|Shadow Dragon|Must defeat via HP damage, casts Black Fangs only.  1,000 HP.  Limit one|
 |Barbariccia|Limit one|
 |Cagnazzo|Limit one|
 |Dark Bahamut|Limit one|
 |Plague|Limit one|
 |Elemental Lord|Limit one due to script|
-|Golbez|Must defeat via 21,001 HP / no "pre-battle" script|
+|Golbez|Disallowed except the Dwarf Castle fight.  No "HA HA HA!" pre-battle script.  Must defeat via HP attacks.  21,001 HP|
 |Zemus Breath|Attack is completely randomized, but is designed to be defeatable|
 
 ## Monster follow-ups
