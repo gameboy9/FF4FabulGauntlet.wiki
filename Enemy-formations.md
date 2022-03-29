@@ -92,10 +92,10 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |King/Queen Eblan|Disallowed due to it being a free battle.|
 |Calcobrena|Disallowed unless normally combined via Calco and Brina|
 |Bard|Disallowed because it's spoony|
-|Dragoon|Allowed, but you have to defeat it.  Same pattern as Fabul|
-|Girl|Allowed; summons Titan, granting a small amount of damage|
-|Karate|Allowed, but you have to defeat it via HP damage|
-|Dark Knight|Allowed, but you have to defeat it via HP damage|
+|Dragoon|Allowed; must defeat via HP damage.  Same pattern as Fabul.  2,500 HP|
+|Girl|Allowed; summons Titan, granting a small amount of damage.  Must defeat via HP damage.  500 HP|
+|Karate|Allowed; must defeat via HP damage.  4,000 HP|
+|Dark Knight|Allowed; must defeat via HP damage.  3,000 HP|
 |Barnabas-Z|Disallowed unless it's via Dr. Lugae I|
 |Attack/Defense Node|Disallowed unless it's with the CPU, see below|
 |Rubicante|Disallowed unless it's the fight you would normally run into in Upper Babil.  Limit one in that scenario.|
