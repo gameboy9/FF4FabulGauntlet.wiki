@@ -43,6 +43,7 @@
 ## FF4: Fabul Gauntlet Exclusive Items
 
 |Item|Attributes|Equip|Comments|
+|----|----------|-----|--------|
 |Blood Dark Sword|+60 Atk, -5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
 |Golbez's Sword|+86 Atk, +5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Golbez has 86 strength in battle|
 |Vampire Sword|+110 Atk, -15 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
