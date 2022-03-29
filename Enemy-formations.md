@@ -41,7 +41,7 @@ Each formation is assigned an "experience point limit" where, when crossed, stop
 
 In hard difficulty, these limits are increased by 50%, or 1.5x.  In very hard difficulty, these limits are increased by 150%, or 2.5x.
 
-** - The "Lunar Boss" fight spots have an XP limit of 200,000 for all spots except the two treasure spot, which is 300,000.
+\* - The "Lunar Boss" fight spots have an XP limit of 200,000 for all spots except the two treasure spot, which is 300,000.
 
 ## HP Percentage Limit
 If a monster has a "percentage-based" attack, then they are restricted to a limit so we don't have, for example, two Ogopogos which would result in an instant party-wipe.
@@ -60,7 +60,7 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Dark Bahamut*|50|
 |Attack Node|        10|
 
-** Doesn't have an HP Percentage attack, but Megaflare plus an HP Percentage attack would be BRUTAL.
+\* Doesn't have an HP Percentage attack, but Megaflare plus an HP Percentage attack would be BRUTAL.
 
 ### Monster difficulty limits
 |Difficulty|Pct |
