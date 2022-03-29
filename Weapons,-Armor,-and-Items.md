@@ -44,11 +44,11 @@
 
 |Item|Attributes|Equip|Comments|
 |----|----------|-----|--------|
-|Blood Dark Sword|+60 Atk, -5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
-|Golbez's Sword|+86 Atk, +5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Golbez has 86 strength in battle|
-|Vampire Sword|+110 Atk, -15 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
-|Megido Sword|+255 Atk, +15 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Casts Mega Flare when used in item|
-|Vampire Spear|+95 Atk|Kain|Absorbs HP, reverse for undead|
+|Blood Dark Sword|+60 Atk, +90 Accuracy, -5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
+|Golbez's Sword|+86 Atk, +86 Accuracy, +5 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Golbez has 86 strength in battle|
+|Vampire Sword|+110 Atk, +90 Accuracy, -15 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Absorbs HP, reverse for undead|
+|Megido Sword|+255 Atk, +99 Accuracy, +15 Str/Vit/Agl/Int/Spirit|Dark Knight Cecil|Casts Mega Flare when used in item|
+|Vampire Spear|+95 Atk, +90 Accuracy|Kain|Absorbs HP, reverse for undead|
 |Erdrick's Sword|+40 Atk, +90 Accuracy|Anyone||
 |Erdrick's Armor|+28 Def|Anyone|Resists Fire, Mute|
 |Silver Shield|+20 Def|Anyone||
