@@ -28,6 +28,8 @@
 |Tier 9|Knife, Lightbringer, Abel's Lance, Gigant Axe, Perseus Bow, Perseus Arrow, Assassin Dagger, Sasuke Katana, Mutsunokami, Godhand, Fiery Hammer, Asura Rod, Nirvana, Requiem Harp, Loki Harp, Megico Sword, Vampire Spear|
 
 ## Armor Tiers
+|Tier|Items|
+|----|-----|
 |Tier 1|IronShield, Dark Shield, Leather Cap, Iron Helm, Clothes, Prisoner Cloth, Leather Garb, Bard Tunic, Iron Armor, Dark Armor, Ruby Ring, Iron Gloves, Dark Gloves, Iron Armlet|
 |Tier 2|DemonShield, Feather Cap, Dark Helm, Hades Armor, Hades Gloves|
 |Tier 3|LightShield, Headband, Hades Helm, Gaia Gear, Demon Armor, Knight Armor, Cursed Ring, Demon Gloves, Silver Armlet|
