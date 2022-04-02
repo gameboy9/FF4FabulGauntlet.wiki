@@ -57,3 +57,21 @@ Wild tier is always tier 1-9, unless "no super" is checked, then it's tier 1-8. 
 \* Trap treasures' item is two tiers higher than the base tier range for that location.  For Lunar Subterrane, the tier range is 8-9 in standard, 7-9 in pro, unless "no super" is checked, then it's tier 8 (or 7-8 in pro) only.
 
 ** Lunar Subterrane boss fights give an automatic tier 9 item, regardless of whether "no super" is checked or not.
+
+## Troia Treasury odds
+
+Troia treasures are treated differently from all other treasures.  The tier between all treasures is constant and is determined as follows:
+
+|Tier|Odds|
+|----|----|
+|1|1/2|
+|2|1/4|
+|3|1/8|
+|4|1/16|
+|5|1/32|
+|6|1/64|
+|7|1/128|
+|8|1/256|
+|8-9*|1/512|
+
+\* - If tier 9 is selected, tier 8 is included as well.
