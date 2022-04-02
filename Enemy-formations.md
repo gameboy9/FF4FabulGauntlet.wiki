@@ -7,8 +7,7 @@ Regular Gauntlets involve these monsters below if "Involve only monsters associa
 |Underground Waterway|Underground Waterway, Damcyan|Octomammoth, Antlion|
 |Mt. Hobs|Antlion Cave, Mt. Hobs, Outside Fabul, Original Fabul Gauntlet|Mom Bomb, Captain, Dragoon|
 |Mt. Ordeals|Outside Mysidia, Mt. Ordeals|Scarmiglione I or II, Dark Knight|
-|Old Baron Waterway|Old Baron Waterway|Baron Guard, Baigan, Cagnazzo, Dark Elf, Dark Dragon, Monk|
-|Magnes Cave|Magnes Cave|None|
+|Old Baron Waterway|Old Baron Waterway, Magnes Cave|Baron Guard, Baigan, Cagnazzo, Dark Elf, Dark Dragon, Monk|
 |Zot Tower|Troia, Zot Tower|Cindy/Mindy/Sandy, Barbariccia|
 |Lower Babil|Outside Dwarf Castle, Lower Babil|Calco/Brina, Dr. Lugae I or II|
 |Eblan Cave|Outside Eblan, Eblan Cave|Shadow Dragon|
@@ -26,7 +25,7 @@ Each formation is assigned an "experience point limit" where, when crossed, stop
 |Area|XP Limit|Boss XP Limit|Trap Treasure Limit|
 |----|--------|-------------|-------------------|
 |Mist Cave|100-300|900|N/A|
-|Underground Waterway|300-800|1,400|N/A|
+|Underground Waterway|300-1,100|2,500|N/A|
 |Mt. Hobs|300-1,100|2,500|N/A|
 |Mt. Ordeals|600-2,200|4,500|N/A|
 |Old Baron Waterway|500-2,500|6,000|N/A|
@@ -42,6 +41,7 @@ Each formation is assigned an "experience point limit" where, when crossed, stop
 |Final Gauntlet|50,000-200,000|Zeromus|N/A|
 
 In hard difficulty, these limits are increased by 50%, or 1.5x.  In very hard difficulty, these limits are increased by 150%, or 2.5x.
+There are minimum XP Limits.  They are the XP limits described above, divided by 4 in Easy difficulty, or 2 in all other difficulties.  There is no minimum XP limit in very easy difficulty.
 
 \* - The "Lunar Boss" fight spots have an XP limit of 200,000 for all spots except the two treasure spot, which is 300,000.
 
@@ -89,7 +89,6 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Zemus, Zeromus|Disallowed, except for the final fight in Zeromus' final form|
 |Dark Elf|Disallowed unless it transitions to the Dark Dragon.  Limit one in that scenario.|
 |Lil' Murderer|Disallowed due to softlock on battle start.|
-|Trap Door|Disallowed due to softlock if it wants to transform.|
 |King/Queen Eblan|Disallowed due to it being a free battle.|
 |Calcobrena|Disallowed unless normally combined via Calco and Brina|
 |Bard|Disallowed because it's spoony|
@@ -99,18 +98,17 @@ If a monster has a "percentage-based" attack, then they are restricted to a limi
 |Dark Knight|Allowed; must defeat via HP damage.  3,000 HP|
 |Barnabas-Z|Disallowed unless it's via Dr. Lugae I|
 |Attack/Defense Node|Disallowed unless it's with the CPU, see below|
-|Rubicante|Disallowed unless it's the fight you would normally run into in Upper Babil.  Limit one in that scenario.|
+|Rubicante|Disallowed unless it's the fight you would normally run into in Upper Babil.  Limit two in that scenario.|
 |Elemental Lords|Disallowed unless it's in the first phase|
 |Baron Captain or General|Limit one|
-|Octomammoth|Limit one|
 |Mom Bomb|Limit one due to explosion rule|
-|Scarmiglione I|Limit one due to script|
 |Sandy/Cindy/Mindy|Limit one each|
 |Shadow Dragon|Must defeat via HP damage, casts Black Fangs only.  1,000 HP.  Limit one|
 |Barbariccia|Limit one|
 |Cagnazzo|Limit one|
 |Dark Bahamut|Limit one|
 |Plague|Limit one|
+|Trap Door|Limit two|
 |Elemental Lord|Limit one due to script|
 |Golbez|Disallowed except the Dwarf Castle fight.  No "HA HA HA!" pre-battle script.  Must defeat via HP attacks.  23,001 HP|
 |Zemus Breath|Attack is completely randomized, but is designed to be defeatable|
@@ -139,9 +137,7 @@ When a certain monster appears in the group, another monster may also appear aut
   - The HP percentage-based attacks exceeds 20/35/50% in normal or easier/hard/very hard difficulties
   - The experience of the fight exceeds 100,000/150,000/250,000 in normal or easier/hard/very hard difficulties.
 - No duplication of bosses allowed except in very hard difficulty.
-- Because Octomammoth and Scarmiglione I causes everyone else in the monster party to be defeated when they are defeated, those two monsters will be excluded if a different monster in the party exceeds 1,200 and 3,000 XP, respectively.
 - Baigan will be excluded if the CPU is also in the group.
-- Scarmiglione I will be excluded if either Cindy/Mindy/Sandy or Dr. Lugae are also in the group.
 - Cindy, Mindy, and Sandy will be excluded if Dr. Lugae is in the group.
 - When the XP limit is crossed, the following "after-effects" are added depending on difficulty:
 
